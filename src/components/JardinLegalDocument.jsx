@@ -5,12 +5,12 @@ const CONTENT = [
   {
     "i": 0,
     "type": "h1",
-    "text": "Jardín · Pixel Room App — Términos de Uso y Política de Privacidad"
+    "text": "Flowers — Términos de Uso y Política de Privacidad"
   },
   {
     "i": 1,
     "type": "p",
-    "text": "Última actualización: 17 de noviembre de 2026 · Versión 1.0"
+    "text": "Última actualización: 8 de Diciembre de 2026 · Versión 1.2"
   },
   {
     "i": 4,
@@ -25,7 +25,7 @@ const CONTENT = [
   {
     "i": 6,
     "type": "p",
-    "text": "«Jardín · Pixel Room App» (la «App») es una aplicación móvil para coleccionar flores en estilo pixel art, decorar un hogar y un jardín virtuales y compartir flores con otras personas mediante códigos escaneables. La App es ofrecida por Cristobal Oñate, RUT/identificación tributaria 21.890.152-2, con domicilio en Chile (en adelante, «nosotros»)."
+    "text": "«FlowersApp» (la «App») es una aplicación móvil para coleccionar flores en estilo pixel art, decorar un hogar y un jardín virtuales y compartir flores con otras personas mediante códigos escaneables. La App es ofrecida por Cristobal Oñate, RUT/identificación tributaria 21.890.152-2, con domicilio en Chile (en adelante, «nosotros»)."
   },
   {
     "i": 7,
@@ -763,7 +763,7 @@ function LegalTable({ rows }) {
 }
 
 /**
- * Documento legal de Jardín · Pixel Room App.
+ * Documento legal de FlowersApp.
  * Conserva el contenido, nombres, correo y enlace del documento original.
  * `showInternalAnnex={false}` oculta el anexo normativo destinado al equipo.
  */
